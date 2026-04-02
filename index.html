@@ -213,12 +213,115 @@
     nav { padding:15px 20px; }
     nav .nav-links { display:none; }
   }
+
+  /* ===== MOBILE: 640px 이하 ===== */
   @media (max-width:640px) {
-    .hero h1 { font-size:2.2rem; }
-    .grid-3 { grid-template-columns:1fr; }
-    .market-stats { grid-template-columns:1fr 1fr; }
-    .product-highlight { grid-template-columns:1fr; }
-    .process-row { flex-direction:column; }
+    html { font-size:15px; }
+
+    /* NAV */
+    nav { padding:12px 16px; }
+    nav .logo { font-size:0.85rem; letter-spacing:1px; }
+
+    /* HERO */
+    .hero { height:100svh; }
+    .hero-content { padding:0 20px; }
+    .hero-badge { font-size:0.65rem; letter-spacing:1.5px; padding:6px 16px; margin-bottom:24px; }
+    .hero h1 { font-size:2rem; }
+    .hero-sub { font-size:1.1rem; }
+    .hero-desc { font-size:0.85rem; }
+
+    /* SECTIONS */
+    section { padding:60px 18px; }
+    .section-title { font-size:1.75rem; }
+    .section-desc { font-size:0.9rem; margin-bottom:36px; }
+
+    /* GRIDS */
+    .grid-3, .grid-2 { grid-template-columns:1fr; gap:16px; margin-top:30px; }
+    .market-stats { grid-template-columns:1fr 1fr; gap:12px; margin:30px 0; }
+
+    /* CARDS */
+    .card { padding:28px 20px; }
+    .card h3 { font-size:1rem; }
+
+    /* PRODUCT HIGHLIGHT */
+    .product-highlight { grid-template-columns:1fr; padding:28px 20px; gap:24px; }
+    .product-list { grid-template-columns:repeat(2,1fr); gap:8px; }
+    .product-tag strong { font-size:0.95rem; }
+
+    /* PRODUCT ANALYSIS */
+    .product-group { padding:20px 16px; }
+    .product-entry { flex-direction:column; align-items:flex-start; gap:4px; padding:12px 0; }
+    .pe-conc { font-size:1.1rem; }
+
+    /* COMPETITOR TABLE — 가로 스크롤 */
+    .comp-table-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+    .comp-table { font-size:0.75rem; min-width:560px; }
+    .comp-table thead th { padding:10px 8px; font-size:0.65rem; }
+    .comp-table tbody td { padding:10px 8px; }
+
+    /* MARKET BOX */
+    .market-box { padding:20px 16px; }
+
+    /* STATS */
+    .stat-box { padding:24px 12px; }
+    .stat-number { font-size:2.2rem; }
+
+    /* PAIN ITEMS */
+    .pain-item { padding:20px 16px; gap:12px; }
+    .pain-item h4 { font-size:0.95rem; }
+    .pain-item p { font-size:0.8rem; }
+
+    /* SOLUTION FLOW */
+    .solution-flow { gap:0; }
+    .flow-step { padding:24px 20px; border-radius:12px !important; margin-bottom:8px; }
+
+    /* PROCESS DIAGRAM */
+    .process-diagram { padding:24px 16px; }
+    .proc-grid { grid-template-columns:repeat(2,1fr) !important; gap:10px !important; }
+    .proc-box { padding:10px 8px; font-size:0.72rem; }
+
+    /* SERVICE CARDS */
+    .service-card { padding:32px 24px; }
+    .service-card h3 { font-size:1.15rem; }
+    .service-card .service-num { font-size:3rem; top:16px; right:20px; }
+    .service-card ul li { font-size:0.78rem; }
+
+    /* TOOL CARDS */
+    .tool-card { padding:24px 20px; }
+
+    /* TIMELINE */
+    .timeline { padding-left:40px; margin:36px 0; }
+    .timeline::before { left:12px; }
+    .timeline-item { padding:18px 20px; }
+    .timeline-item::before { left:-34px; width:12px; height:12px; }
+    .timeline-item h4 { font-size:0.95rem; }
+    .timeline-item p { font-size:0.78rem; }
+
+    /* RESULT CARDS */
+    .result-card { padding:28px 20px; }
+    .result-card .result-metric { font-size:2.4rem; }
+
+    /* BANNER */
+    .banner { padding:48px 20px; }
+    .banner h3 { font-size:1.3rem; margin-bottom:16px; }
+    .banner p { font-size:0.85rem; }
+
+    /* CLOSING */
+    .closing { padding:80px 20px; }
+    .closing h2 { font-size:2rem; }
+    .closing p { font-size:0.9rem; }
+
+    /* FOOTER */
+    footer { padding:32px 20px; }
+  }
+
+  /* ===== VERY SMALL: 380px 이하 ===== */
+  @media (max-width:380px) {
+    .hero h1 { font-size:1.7rem; }
+    .section-title { font-size:1.5rem; }
+    .market-stats { grid-template-columns:1fr; }
+    .product-list { grid-template-columns:1fr; }
+    .stat-number { font-size:1.9rem; }
   }
 </style>
 </head>
@@ -382,6 +485,7 @@
     K-뷰티 세럼 시장의 주요 경쟁사와 스킨스탠다드의 포지셔닝을 비교합니다. 연구소 기반 브랜드라는 점은 경쟁사 대비 확실한 차별 요소입니다.
   </p>
 
+  <div class="comp-table-wrap">
   <table class="comp-table">
     <thead><tr><th>브랜드</th><th>2024 매출</th><th>핵심 제품</th><th>강점</th><th>약점</th></tr></thead>
     <tbody>
@@ -422,6 +526,7 @@
       </tr>
     </tbody>
   </table>
+  </div>
 
   <div style="margin-top:30px; padding:24px 32px; background:rgba(200,255,0,0.03); border:1px solid rgba(200,255,0,0.08); border-radius:12px;">
     <p style="font-size:0.88rem; color:var(--gray-400); line-height:1.8; text-align:center;">
@@ -595,7 +700,7 @@
   <div class="process-diagram">
     <div class="process-title">AI 작업 프로세스 상세</div>
 
-    <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:20px; text-align:center;">
+    <div class="proc-grid" style="display:grid; grid-template-columns:repeat(4,1fr); gap:20px; text-align:center;">
       <!-- ROW 1: 자료 수집 -->
       <div>
         <div class="proc-box blue" style="width:100%;">제품 자료 수령</div>
@@ -617,7 +722,7 @@
 
     <div style="text-align:center; padding:12px 0; color:var(--gray-600); font-size:1.2rem;">↓</div>
 
-    <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:20px; text-align:center;">
+    <div class="proc-grid" style="display:grid; grid-template-columns:repeat(4,1fr); gap:20px; text-align:center;">
       <div>
         <div class="proc-box green" style="width:100%;">AI 카피 생성</div>
         <div class="proc-label">Claude/GPT 리라이팅·다국어 번역</div>
@@ -638,7 +743,7 @@
 
     <div style="text-align:center; padding:12px 0; color:var(--gray-600); font-size:1.2rem;">↓</div>
 
-    <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:20px; text-align:center;">
+    <div class="proc-grid" style="display:grid; grid-template-columns:repeat(4,1fr); gap:20px; text-align:center;">
       <div>
         <div class="proc-box yellow" style="width:100%;">국내 배포</div>
         <div class="proc-label">Threads · Instagram · 블로그</div>
